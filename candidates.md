@@ -150,3 +150,45 @@ Full lines for A, B, D, E in pairwise section.
 
 - No gambling, alcohol, riba, crypto, or judge-directed text.
 - Story only; ASCII quotes as straight `"`.
+
+---
+
+## Round 2 (reviewer pass — ending clarity)
+
+**Feedback:** Prior winner’s close (`"Finally, that's you speaking."`) fails C3 on first read: “speaking” has no clear referent, so the last words do not recolor the counting ritual. Ten-vs-three also slows the turn.
+
+### Twelve new candidates (chars)
+
+| id | line | chars | character / turn / ending snap |
+|----|------|-------|--------------------------------|
+| R2-01 | Coach Dana blocked the ladder until I said the number I was stuck on; I said four and dove, and she hollered, "That was the dive." | 130 | diver / names stuck number / **That was the dive.** |
+| R2-02 | The tailor chalked hems without measuring until the soldier brought back the dress uniform with medals where the heart should breathe, and he measured. | 151 | tailor / medals on chest / **and he measured.** |
+| R2-03 | Each dusk the aquarium docent dimmed one tank last so the octopus could hunt; the night she dimmed it first, he inked the glass reading HELLO. | 142 | docent / order reversed / **reading HELLO** |
+| R2-04 | The clock repairman stopped every watch at 6:14 until a boy asked why; he said, "That was supper," and handed the boy his father's watch running. | 145 | repairman / boy asks / **watch running** |
+| R2-05 | Every morning the crossing guard high-fived only kids who looked scared; the morning she high-fived nobody she walked the empty crosswalk herself, cane first. | 158 | guard / empty morning / **cane first** |
+| R2-06 | Pete greased only the left training wheel on loaner bikes till a girl rode straight without asking and he filed the right one, smiling. | 135 | Pete / rides straight / **right one, smiling** |
+| R2-07 | On the high board I had to shout each number to ten; I shouted two and jumped, and Coach said, "You chose the dive." | 116 | diver / stops at two / **You chose the dive.** |
+| R2-08 | The night baker burned every loaf on purpose so neighbors would knock; when they stopped coming he baked one sweet and left the door unlocked. | 142 | baker / loneliness / **door unlocked** |
+| R2-09 | I practiced apologies in the mirror for clients who could not, until the widow asked me to say hers aloud and I could not finish it for her. | 140 | coach-apologies / widow speaks / **for her** |
+| R2-10 | Luis sold tamales from a cooler labeled EMPTY when sold out; the night he wrote EMPTY full he fed the block for free. | 117 | Luis / EMPTY full / **for free** |
+| R2-11 | Tess captioned birds on the rehab aviary chalkboard until the one-wing owl drew crowds; she erased its name and wrote, "Not a show." | 132 | Tess / crowds / **Not a show.** |
+| R2-12 | My uncle measured rain in open mugs on the sill, not the gauge, until the mugs went dry the week he moved out and the gauge still said storm. | 141 | uncle / mugs dry / **still said storm** |
+
+**Shortlist for pairwise:** R2-07, R2-04, R2-01, R2-05, R2-11 plus **CUR** (round-1 diving line).
+
+### Pairwise (strict C3: first-time reader gets the snap)
+
+| Pair | First diff | Verdict | Reason |
+|------|------------|---------|--------|
+| CUR vs R2-07 | C3 | **R2-07** | “You chose the dive” names the turn (agency beats ritual); CUR’s “you speaking” is ambiguous. |
+| CUR vs R2-04 | C3 | **R2-04** | Supper time + running watch re-times the stopped watches; CUR vague close. |
+| R2-07 vs R2-04 | C4 | **R2-07** | C3 both land; R2-07 says the same story level in 29 fewer bytes. |
+| R2-07 vs R2-01 | C3 | **R2-07** | “You chose” is explicit agency; R2-01’s “That was the dive” blurs speech vs splash. |
+| R2-07 vs R2-05 | C3 | **R2-05** margin thin | “cane first” is strong, but needs more inference; R2-07’s dialogue closes in one read. |
+| R2-07 vs R2-11 | C1 | **R2-07** | fuller human arc; R2-11 is closer to vignette though “Not a show” snaps. |
+
+**Round 2 winner: R2-07** — kept diving premise, fixed turn (shout to ten, jump at two) and ending (coach names choice, not obedience).
+
+**Deployed line:** 116 chars, 116 bytes (ASCII).
+
+`On the high board I had to shout each number to ten; I shouted two and jumped, and Coach said, "You chose the dive."`
