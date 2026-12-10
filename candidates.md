@@ -192,3 +192,23 @@ Full lines for A, B, D, E in pairwise section.
 **Deployed line:** 116 chars, 116 bytes (ASCII).
 
 `On the high board I had to shout each number to ten; I shouted two and jumped, and Coach said, "You chose the dive."`
+
+---
+
+## Blind round 1 revision (1733/1960)
+
+**Why the prior line lost:** The shout-to-ten drill had no in-story reason (judge: unexplained ritual). The close `"You chose the dive"` only restates what the narrator already did (jump at two), so C3 stayed flat on first read.
+
+**New entry (122 chars, ASCII):**
+
+`Dad taught me to tie knots that never slipped; at his funeral I tied his tie, and for the first time my hands shook loose.`
+
+Character: narrator and Dad; turn: flawless skill fails at the funeral tie; ending snap: **hands shook loose** re-reads “never slipped” as control, not competence.
+
+**Pairwise vs runners-up (judge order):**
+
+| Pair | Verdict | First diff | Note |
+|------|---------|------------|------|
+| New vs R2-07 (diving) | **New** | C1/C3 | Funeral tie completes arc; diving line’s turn still reads as drill obeyed then stopped early. |
+| New vs R2-04 (clock 6:14) | **New** | C3 | “shook loose” lands in one beat; clock line needs supper + running watch to close. |
+| New vs R2-05 (crossing guard / cane first) | **New** | C2/C3 | Knot/tie/contrast is one concrete object chain; guard ending is sharper but more inferred. |
